@@ -1,0 +1,14 @@
+
+{
+    "name": "Blackjack Trainer",
+    "short_name": "Blackjack",
+    "description": "Entrenamiento de Blackjack y conteo de cartas Hi-Lo",
+    "id": "./",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#081c15",
+    "theme_color": "#0b3828",
+    "lang": "es"
+}
